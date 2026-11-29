@@ -163,3 +163,16 @@ footer { grid-area: footer; }
 input.invalid {
   border: 2px solid #B3261E;
 }
+
+
+/* ---- Lab 6 · the saved message, and the Delete button beside Edit */
+
+.success {
+  border-left: 4px solid #1F6F3E;
+  padding-left: 1rem;
+  color: #1F6F3E;
+}
+
+form.inline {
+  display: inline;
+}
