@@ -1,4 +1,4 @@
-// ---- 1. deliveries.html: litres, checked as typed
+// ---- 1. deliveries.php: litres, checked as typed
 
 const litres = document.querySelector('#litres');
 const litresMessage = document.querySelector('#litres-message');
@@ -27,7 +27,7 @@ if (litres) {
 }
 
 
-// ---- 2. deliveries.html: member number, checked on blur
+// ---- 2. deliveries.php: member number, checked on blur
 
 const member = document.querySelector('#member');
 const memberMessage = document.querySelector('#member-message');
@@ -52,7 +52,7 @@ if (member) {
 }
 
 
-// ---- 3. deliveries.html: the form, stopped before it is sent
+// ---- 3. deliveries.php: the form, stopped only when something is wrong
 
 const deliveryForm = document.querySelector('#delivery-form');
 const formMessage = document.querySelector('#form-message');
@@ -76,7 +76,7 @@ if (deliveryForm) {
 }
 
 
-// ---- 4. routes.html: the routes, filtered as you type
+// ---- 4. routes.php: the routes, filtered as you type
 
 const search = document.querySelector('#route-search');
 const routeCount = document.querySelector('#route-count');
@@ -105,7 +105,7 @@ if (search) {
 }
 
 
-// ---- 5. deliveries.html: the accepted total
+// ---- 5. deliveries.php: the accepted total
 
 const totalCell = document.querySelector('#accepted-total');
 
